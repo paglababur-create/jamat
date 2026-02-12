@@ -1,0 +1,8 @@
+{
+  "name": "Bangladesh Jamaat-e-Islami Official Portal",
+  "description": "A professional and modern informational website for the Bangladesh Jamaat-e-Islami organization, featuring news, ideology, and an AI-powered information assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
